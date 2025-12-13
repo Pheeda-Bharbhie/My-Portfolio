@@ -1,0 +1,168 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family:'sans-serif';
+}
+:root{
+    --primary-color1: #90A955;
+    --primary-color2: #ECF39E;
+}
+header{
+    padding: 20px;
+    background-color: white;
+    display: flex;
+    justify-items: center;
+    justify-content: space-between;
+}
+.head-row{
+    display: flex;
+    margin: 10px;
+}
+.text{
+    font-size: 2rem;
+    text-decoration: underline;
+    padding: 15px 20px;
+    color: var(--primary-color1);
+}
+nav{
+    padding: 5px;
+    display: inline-flex;
+}
+nav a{
+    color: var(--primary-color1);
+    text-decoration: underline;
+    padding: 5px;
+}
+#about{
+    font-size: 1.2rem;
+    padding: 5px;
+    color: black;
+}
+#project{
+    padding: 5px;
+    font-size: 1.2rem;
+    color: black;
+}
+#contributions{
+    font-size: 1.2rem;
+    padding: 5px;
+    color: black;
+}
+#contact{
+    font-size: 1.2rem;
+    padding: 5px;
+    color: black;
+}
+.par{
+    font-size: 0.7rem;
+    padding: 5px;
+    text-decoration: none;  
+}
+.main-1{
+    margin: 5px;
+    padding: 20px;
+    display: flex;
+}
+.text-side{
+    padding: 25px;
+    display: grid;
+
+}
+
+#Farida{
+    color: var(--primary-color1);
+}
+.hello{
+    padding: 10px 20px;
+    color: black;
+    width: 70%;
+    text-align: left;
+    height: 70%;
+
+}
+.hello h1{
+    font-size: 2.5rem;
+}
+.hello p{
+    font-size: 1.3rem;
+    line-height: 40px;
+}
+.list{
+    padding: 10px 20px;
+    color: black;
+    width: 70%;
+    text-align: left;
+    font-size: 1rem;
+}
+.list ul{
+    margin-top: 3px;
+}
+.list ul li{
+    list-style: none;
+}
+.fa{
+    color: var(--primary-color1);
+    padding: 5px;
+}
+.btn-1{
+    padding: 10px 20px;
+    width: 70%;
+    text-align: left;
+}
+button{
+    color: black;
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin: 15px;
+    padding: 10px 15px;
+    background-color: var(--primary-color1);
+    border-radius: 25px;
+    border: 3px;
+}
+.btn-1 a{
+    text-decoration: underline;
+    color: var(--primary-color1);
+    padding: 10px 20px;
+    margin: 10px;
+}
+.image-side{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+} 
+.name{
+    font-weight: 600;
+    border-radius: 50px;
+    color: black;
+    background-color: var(--primary-color1);
+    height: 50px;
+    width: 70px;
+    display: flex;
+    place-items: center;
+    box-sizing: border-box;
+    justify-content: center;
+    margin-top: -30px;
+    opacity: 0.8;
+    padding: 40px;
+    font-size: 1.3rem;
+
+}
+.image-side img{
+    border-radius: 50%;
+    display: block;
+    height: auto;
+
+}
+footer{
+    width: 100%;
+    position: absolute;
+    background-color: var(--primary-color1);
+    height: 2.2rem;
+    display: grid;
+    place-items: center;
+    font-size: 1.5rem;
+    color: black;
+    margin: 5px;
+}
+
+
